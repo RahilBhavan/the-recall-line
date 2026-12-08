@@ -1,0 +1,35 @@
+{
+  "id": "initial-alert-policy-scorecard",
+  "reader": "Recruiter or engineer inspecting a fictional recall simulation in a browser or README",
+  "decision": "Compare the initial warehouse holding choices with the same seven on-site units",
+  "title": "Compare hold policies",
+  "point": "Adding uncertain records catches 2 affected units missed by the trace-only policy and leaves 2 more unaffected units free than the blanket hold.",
+  "comparison": "Trace plus uncertainty versus trace only on affected units left free, and versus blanket hold on unaffected units held",
+  "form": "table",
+  "values_count": 6,
+  "accents": 1,
+  "accent_meaning": "title-value",
+  "illustration": true,
+  "illustration_labeled": true,
+  "sources": [
+    {
+      "title": "Fictional incident at 14:03 from the checked-in case module",
+      "url": "https://github.com/RahilBhavan/the-recall-line/blob/main/site/incident.mjs",
+      "as_of": "2026-12-08"
+    }
+  ],
+  "alt": "At the first alert in a fictional recall, trace plus uncertainty leaves zero affected units on site free and holds one unaffected unit. A blanket hold also leaves zero affected units free but holds three unaffected units. Trace only leaves two affected units free. The comparison covers 7 on-site units.",
+  "sizes_checked": ["743x492", "390x2164"],
+  "feed_width_viewed": true,
+  "min_label_px": 14,
+  "point_px": 17,
+  "contrast_min": 12.82,
+  "measured_by": "Chromium CSS values and relative-luminance calculation on solid Proofline pairs",
+  "attached_in": {"post": "README.md", "image": "scorecard.png"},
+  "warn_reasons": {
+    "title shares no number or quantifier": "The heading stays stable across interactive snapshots and the sentence directly below states the current numeric result.",
+    "smallest label renders": "The responsive page was read directly at 390 CSS px. This is a site and README figure.",
+    "the point renders": "The point is web body text directly above a native table and is readable in the responsive layout.",
+    "no five-second test recorded": "There was no independent human reader test."
+  }
+}
