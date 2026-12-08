@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Replay a fictional factory recall and compare three holding policies as component records arrive.">
+  <title>The Recall Line · Factory recall simulator</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.mjs" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to evidence timeline</a>
+  <header class="site-header">
+    <div class="page masthead">
+      <span>Rahil Bhavan Research</span>
+      <a href="https://github.com/RahilBhavan/the-recall-line">Source &amp; methods <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Factory recall simulator</p>
+        <h1 id="page-title">The Recall Line</h1>
+      </div>
+      <p class="premise">A defective pump seal reached the production line. One affected unit already shipped. Can you hold the rest without stopping every unit on site?</p>
+    </section>
+
+    <section class="evidence" id="workspace" aria-labelledby="evidence-heading">
+      <div class="timeline">
+        <h2 id="evidence-heading">Evidence timeline</h2>
+        <div id="steps" role="group" aria-label="Evidence snapshots"></div>
+      </div>
+      <div class="current-evidence" aria-live="polite" aria-atomic="true">
+        <h3 id="update-title"></h3>
+        <p id="update-detail"></p>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <section class="policies" aria-labelledby="policy-heading">
+        <p class="eyebrow">Simulation scorecard</p>
+        <h2 id="policy-heading">Compare hold policies</h2>
+        <p id="finding" aria-live="polite"></p>
+        <table aria-describedby="score-note">
+          <thead>
+            <tr><th scope="col">Policy</th><th scope="col">Affected on site<br>left free</th><th scope="col">Unaffected<br>held</th></tr>
+          </thead>
+          <tbody id="policy-rows"></tbody>
+        </table>
+        <p class="note" id="score-note"><strong id="shipped"></strong> Scores use the fictional ground truth. Each row applies its policy to the same seven on-site units, as if deciding at this evidence cutoff.</p>
+      </section>
+
+      <section class="trace" aria-labelledby="trace-heading">
+        <p class="eyebrow">Operator evidence</p>
+        <h2 id="trace-heading">Trace a finished unit</h2>
+        <label for="unit">Finished unit</label>
+        <select id="unit"></select>
+        <div id="trace-card" aria-live="polite" aria-atomic="true"></div>
+      </section>
+    </div>
+
+    <footer>
+      <p>Independent project · Fictional records and simplified hold policies</p>
+      <p>A missing link in the ledger can still hide an affected unit.</p>
+    </footer>
+  </main>
+  <noscript>This replay needs JavaScript. The case and evaluation are available in the repository.</noscript>
+</body>
+</html>
