@@ -19,3 +19,11 @@ These entries record the meaningful product, modeling, validation and delivery c
 | Use Proofline 1.0.0 and reserve citrus for the active evidence time. | The portfolio identity owns fonts and color. Accenting the active cutoff links the only bright mark to a decision-changing interaction. Status also has text and `aria-pressed`. | The exact review captures use Archivo and IBM Plex Sans, with visible keyboard focus. Width and contrast receipts are in [verification](verification.md). |
 | Use a single static module site and built-in Node tools. | The evaluation and demo share the same engine, with no build system, runtime credentials or package installation. Node CI checks the deterministic verifier. A separate Playwright check exercises real browser behavior. | `npm test`, `npm run benchmark` and the Chromium check ran successfully. The browser check starts an isolated loopback file server and shuts it down. |
 | Include the actual scorecard crop and a 390 px capture. | The crop shows the finding at a legible size in the README. The full phone image records the exact vertical flow. | Both generated captures are hashed in the [verification record](verification.md). |
+
+## GitHub delivery
+
+This is a public repository under RahilBhavan so the project can be reviewed and run as a standalone portfolio case. The implementation and review used separate AI agent passes.
+
+GitHub Pages serves the gh-pages branch, generated from site/ with git subtree split. The source branch retains the benchmark, tests, and records.
+
+The published HTML, CSS, and three JavaScript modules matched the reviewed source bytes over HTTPS. JavaScript module requests returned a JavaScript content type.

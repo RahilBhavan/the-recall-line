@@ -1,5 +1,7 @@
 # The Recall Line: replay a factory hold as evidence arrives
 
+
+**Live:** https://rahilbhavan.github.io/the-recall-line/
 ![At the first alert in a fictional recall, trace plus uncertainty leaves zero affected units on site free and holds one unaffected unit. A blanket hold also leaves zero affected units free but holds three unaffected units. Trace only leaves two affected units free.](docs/scorecard.png)
 
 A fictional pump seal recall puts three holding policies against the same stock. Move through the evidence timeline, trace a finished unit to its component lot, and see how each policy handles split bins, renamed rework inputs and merged kits.
